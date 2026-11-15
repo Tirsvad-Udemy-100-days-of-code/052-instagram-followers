@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-04 | Deprecated | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Initial version | [4cd695e] |
 | 2026-11-04 | Deprecated | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Accepted on RC-001 (Go)<br>Mode: autonomous, not independent | [4cd695e] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 8, success criterion 6, a scope item, an out-of-scope item, two risks and a constraint for the baseline milestone MIL-005; set the domain to education; reviewed in autonomous mode, not independent | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 8, success criterion 6, a scope item, an out-of-scope item, two risks and a constraint for the baseline milestone MIL-005; set the domain to education; reviewed in autonomous mode, not independent | [92d923f] |
 
 ---
 
@@ -140,3 +140,4 @@ Proceed — the scope is small, the risk is contained by the mock service, and t
 [4cd695e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/commit/4cd695e8db91dd3f01f69e097cdf02098de2c144
 [PP-001]: ./project-plan.md
 [MIL-005]: ./milestones/mil-005-framework-baseline.md
+[92d923f]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/commit/92d923f719c33d98cdacf666c9a029cd9a6f5e23

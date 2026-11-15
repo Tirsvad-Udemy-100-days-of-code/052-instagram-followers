@@ -10,7 +10,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-04 | Deprecated | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Initial version | [4cd695e] |
-| 2026-11-16 | Proposed | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added MIL-005 and its review records RC-011 to RC-014; set the domain of BC-001 and PP-001 to education; added the wiki row; reviewed in autonomous mode, not independent | pending |
+| 2026-11-16 | Proposed | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added MIL-005 and its review records RC-011 to RC-014; set the domain of BC-001 and PP-001 to education; added the wiki row; reviewed in autonomous mode, not independent | [92d923f] |
 
 ---
 
@@ -85,3 +85,4 @@ The wiki (`docs/wiki/`) is documentation, not an artifact with an ID or a Langua
 [RC-013]: ./reviews/rc-013-milestone-005.md
 [RC-014]: ./reviews/rc-014-wiki-baseline.md
 [RC-010]: ./reviews/rc-010-wiki.md
+[92d923f]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/commit/92d923f719c33d98cdacf666c9a029cd9a6f5e23
