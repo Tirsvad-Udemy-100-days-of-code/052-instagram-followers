@@ -4,15 +4,16 @@
 | Key | Value |
 | --- | --- |
 | ID | BC-001 |
-| CrossReference | [SA-001] |
+| CrossReference | [SA-001], [PP-001], [MIL-005] |
 | Language | en |
-| Domain | it |
+| Domain | education |
 
 ## Version History
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-04 | Deprecated | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Initial version | [4cd695e] |
-| 2026-11-04 | Accepted | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Accepted on RC-001 (Go)<br>Mode: autonomous, not independent | [4cd695e] |
+| 2026-11-04 | Deprecated | Jens Tirsvad Nielsen | S01 (AI as stand-in) | Accepted on RC-001 (Go)<br>Mode: autonomous, not independent | [4cd695e] |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 8, success criterion 6, a scope item, an out-of-scope item, two risks and a constraint for the baseline milestone MIL-005; set the domain to education; reviewed in autonomous mode, not independent | pending |
 
 ---
 
@@ -43,6 +44,7 @@ A small, well-documented repository helps the participant prove the skill, helps
 5. Document run and test instructions, including a local `.venv`, in the README.
 6. Publish a wiki in English, Danish and Bahasa Malaysia, with a screenshot per lecture step and a note on what each step teaches.
 7. Set a repository description and topics on the git host.
+8. Bring the finished project to the common baseline of the framework: the adopted framework release, a README that lists only the documents of the repository and names the terms-of-use caveat, licence and project URL metadata, the editor settings of the baseline and an `.env.example` that also names the settings of the program ([MIL-005]).
 
 ## Scope
 
@@ -53,12 +55,14 @@ A small, well-documented repository helps the participant prove the skill, helps
 - pytest unit tests with a fake driver; Doxygen comments and a `Doxyfile`.
 - README from the framework template; wiki in `en`, `da`, `ms`; screenshots per lecture step.
 - Git host metadata (description, topics) and one pull request per milestone.
+- The baseline milestone [MIL-005]: the framework release, the README without the private framework files in its appendix, licence and project URL metadata, `.editorconfig`, `.env.example`, review records and an updated traceability matrix. It changes no behaviour of the program.
 
 ### Out of Scope
 
 - Running the bot against the real Instagram, or any evasion of bot detection.
 - Committing, printing or testing the contents of `.env` (tokens are for the maintainer's own use).
 - Packaging for PyPI; any runtime dependency other than Selenium.
+- Any change to `src/`, `tests/`, the workflow files or the wiki pages in the baseline milestone [MIL-005]. That milestone starts no browser, opens no web page, signs in to no site, follows no account and runs no container; the tests use fakes.
 
 ## Expected Benefits
 
@@ -85,6 +89,7 @@ The repository belongs to the Tirsvad-Udemy-100-days-of-code collection and show
 | 3 | Lecture-step screenshots | one per step 1 to 5 in README and wiki | image files referenced |
 | 4 | Secrets in repository | 0 | scan for token values |
 | 5 | Runtime dependencies | only `selenium` | `pyproject.toml` |
+| 6 | The baseline milestone is done (objective 8) | `framework/scripts/check-readme.sh`, `check-languages.sh` and `check-editorconfig.sh` exit with code 0, `python -m pytest` passes, 100 % of the continuous integration (CI) checks of the pull request of [MIL-005] pass | The script exit codes and the pull request status on the git host |
 
 ## Risks
 
@@ -94,6 +99,8 @@ The repository belongs to the Tirsvad-Udemy-100-days-of-code collection and show
 | Login to the mock needs credentials the AI does not have | Screenshots cannot be captured | Credentials come from environment variables; capture screenshots of the public pages and mark what needs the owner's login |
 | Token leaks into history | Security incident | `.env` in `.gitignore`; never read into code; stop on any exposure |
 | GUI test takes the host desktop | Disturbs the user | Run the browser headless or in a container, as `gui-testing.md` says |
+| Automating a third-party service can break its terms of use, and the followers of an account are other people's profiles | The reader's account may be blocked or limited, and other people are affected | The README and the wiki say so in a neutral note; the mock service Share-a-Naan is the supported target and the real Instagram is out of scope; the reader reads the terms before running the bot |
+| The documents of the baseline milestone [MIL-005] change documents that were accepted earlier, and an AI stand-in for S01 reviews them | A defect is missed because the review is not independent | Every review record of the baseline says `Mode: autonomous, not independent`, `src/` and `tests/` are not changed, the tests run before and after, and the end-of-run summary lists the reviews for challenge |
 
 ## Assumptions
 
@@ -105,8 +112,9 @@ The repository belongs to the Tirsvad-Udemy-100-days-of-code collection and show
 
 - Python 3.13 or newer; `venv`; `pytest`; constants in `constants.py`; `pyproject.toml`.
 - Layout `src/`, `tests/`, `docs/`.
-- Product Owner language English, domain IT.
+- Product Owner (PO) language English and PO domain education (it was IT until [MIL-005]; the documents that [MIL-005] does not change keep the domain `it`, see the Open Issues of [PP-001]).
 - One branch and pull request per milestone.
+- The baseline milestone [MIL-005] starts 2026-11-16 and is finished within one week, by 2026-11-23. For that milestone only, an AI stand-in for S01 reviews and accepts the changed documents.
 
 ## Cost–Benefit Assessment
 
@@ -130,3 +138,5 @@ Proceed — the scope is small, the risk is contained by the mock service, and t
 
 [SA-001]: ./stakeholder-analysis.md
 [4cd695e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/commit/4cd695e8db91dd3f01f69e097cdf02098de2c144
+[PP-001]: ./project-plan.md
+[MIL-005]: ./milestones/mil-005-framework-baseline.md

@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,9 @@ version = "0.1.0"
 description = "Day 52 of 100 Days of Code: a Selenium bot that follows the followers of a target account on the Share-a-Naan mock service."
 readme = "README.md"
 requires-python = ">=3.13"
-license = { file = "LICENSE" }
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Jens Tirsvad Nielsen" }]
 dependencies = ["selenium==4.52.0"]
 
 [project.optional-dependencies]
@@ -16,6 +18,11 @@ dev = ["pytest==9.2.0", "ruff==0.17.3", "mypy==2.4.1"]
 
 [project.scripts]
 instagram-followers = "instagram_followers.presentation.main:main"
+
+[project.urls]
+Repository = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers"
+Documentation = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/wiki"
+"Issue tracker" = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

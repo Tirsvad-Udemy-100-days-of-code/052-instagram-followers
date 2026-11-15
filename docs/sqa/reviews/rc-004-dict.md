@@ -66,3 +66,4 @@ Go — Mandatory criteria pass; 3 and 4 are N-A because the artifacts they check
 [QC-DICT-001]: ../../../framework/qc/artifacts/qc-dictionary.md
 [QC-LANG-001]: ../../../framework/qc/artifacts/qc-language-domain.md
 [4cd695e]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/commit/4cd695e8db91dd3f01f69e097cdf02098de2c144
+[PP-001]: ../../project-plan.md

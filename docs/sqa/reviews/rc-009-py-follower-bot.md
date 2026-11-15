@@ -60,3 +60,4 @@ Go — Every Mandatory criterion passes. Optional criterion 13 was fixed (pinned
 [MIL-002]: ../../milestones/mil-002-follower-bot.md
 [QC-PY-001]: ../../../framework/qc/code/qc-programming-python.md
 [2a2838f]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/commit/2a2838fba36dd4d83c3bb1a4a12fc2d143c7d211
+[PP-001]: ../../project-plan.md
