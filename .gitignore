@@ -1,6 +1,7 @@
 # Secrets: personal tokens and credentials, never committed
 .env
 .env.*
+!.env.example
 
 # Python
 __pycache__/
@@ -15,6 +16,9 @@ htmlcov/
 # Virtual environments
 .venv/
 venv/
+
+# AI prompt log (the repository is public)
+/docs/ai-prompts/
 
 # Doxygen output
 docs/doxygen/

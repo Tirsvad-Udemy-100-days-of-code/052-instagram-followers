@@ -19,9 +19,12 @@ The assignment has five steps: get credentials, create the `InstaFollower` class
 
 - `src/instagram_followers/` holds the bot in clean-architecture layers (`domain`, `application`, `infrastructure`, `presentation`) and `constants.py`.
 - `tests/` holds the pytest tests, which use a fake driver and need no browser or network.
+- `framework/` is the SQA and QC framework (a git submodule) that the project documents follow.
+- `.editorconfig` holds the editor settings of the framework baseline.
+- `.env.example` holds placeholders for the git host tokens that the framework scripts read, and the settings of the program (`INSTA_USERNAME`, `INSTA_PASSWORD`) as comments; the program reads them from the environment, not from `.env`.
 - `docs/` holds the project documents and the wiki (English, Danish and Bahasa Malaysia).
 
-The bot targets the mock service Share-a-Naan. Running bots against the real Instagram can get an account banned and is not supported.
+The bot targets the mock service Share-a-Naan. Running bots against the real Instagram can get an account banned and is not supported. Automating a third-party service may violate its terms of use, and the followers of an account are other people's profiles: read the terms of a service before you run a bot against it.
 
 ### Lecture steps
 
@@ -101,7 +104,7 @@ API documentation can be generated with `doxygen Doxyfile` (output in `docs/doxy
 
 ## 📄 License
 
-AGPL-3.0, see [LICENSE][license].
+The project is licensed under the GNU Affero General Public License v3.0 only (AGPL-3.0-only); see the [LICENSE][license] file.
 
 ## 🔗 Links
 
@@ -115,7 +118,6 @@ The documents a newcomer needs, in reading order.
 
 | Document | What it tells you |
 | --- | --- |
-| [AGENTS.md][agents] | The rules AI agents follow in this repository |
 | [Business Case][BC-001] | Why the project exists, its scope and success criteria |
 | [Stakeholder Analysis][SA-001] | Who is involved; the stakeholder IDs used for owners and reviewers |
 | [Project Plan][PP-001] | The gateways and their schedule |
@@ -123,8 +125,6 @@ The documents a newcomer needs, in reading order.
 | [Artifact registry][registry] | Where each artifact type lives, the next version, the PO language and domain |
 | [Domain dictionary][DICT-001] | The PO terms and the IT terms |
 | [Traceability matrix][TM-001] | How the artifacts link and when each was last reviewed |
-| [Framework README][framework-readme] | The framework this project uses |
-| [Framework changelog][framework-changelog] | What changed in each framework release |
 
 ---
 
@@ -142,7 +142,6 @@ The documents a newcomer needs, in reading order.
 [repository]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers
 [documentation]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/wiki
 [issues]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/052-instagram-followers/issues
-[agents]: ./AGENTS.md
 [BC-001]: ./docs/business-case.md
 [SA-001]: ./docs/stakeholder-analysis.md
 [PP-001]: ./docs/project-plan.md
@@ -150,5 +149,3 @@ The documents a newcomer needs, in reading order.
 [registry]: ./docs/artifact-registry.md
 [DICT-001]: ./docs/dictionary.md
 [TM-001]: ./docs/sqa/traceability-matrix.md
-[framework-readme]: ./framework/README.md
-[framework-changelog]: ./framework/CHANGELOG.md
