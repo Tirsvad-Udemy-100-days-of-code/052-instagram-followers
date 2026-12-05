@@ -52,7 +52,8 @@ jobs:
         run: ruff format --check --diff src tests
 
   type-check:
-    name: Type check
+    # the job's name has no space: the runner uses it as a DNS alias of the job container
+    name: type-check
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -112,7 +113,8 @@ jobs:
         run: actionlint
 
   quality-gate:
-    name: Quality gate
+    # the job's name has no space: the runner uses it as a DNS alias of the job container
+    name: quality-gate
     # One stable check name for branch protection, whatever jobs are added later.
     if: ${{ always() }}
     needs: [lint, type-check, test, workflow-lint]
